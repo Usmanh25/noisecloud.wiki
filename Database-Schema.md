@@ -3,13 +3,41 @@
 ## users
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
-| `id`              | int       | not null, primary key |
-| `email `          | str       | not null, unique      |
-| `name`            | str       | not null              |
-| `password_digest` | str       | not null              |
-| `session_token`   | str       | not null, unique      |
+| `id`              | integer   | not null, primary key |
+| `email `          | string    | not null, unique      |
+| `name`            | string    | not null              |
+| `password_digest` | string    | not null              |
+| `session_token`   | string    | not null, unique      |
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+## songs
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `title`           | string    | not null, indexed     |
+| `uploader_id`     | integer   | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+
+* `uploader_id` references `users`
+* index on `title`
+* index on `uploader_id`
+
+## comments
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `body`            | string    | not null              |
+| `commenter_id`    | integer   | not null, indexed, foreign key|
+| `song_id`         | integer   | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+
+* `commenter_id` references `users`
+* `song_id` references `songs`
+* index on `commenter_id`
+* index on `song_id`
