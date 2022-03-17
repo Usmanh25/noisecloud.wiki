@@ -7,6 +7,14 @@
 - `POST /api/session` - login user
 - `DELETE /api/session` - logout user
 
+### tracks
+- `GET /api/tracks` - return all tracks
+- `GET /api/tracks/id` - return single track
+- `GET /users/userid/tracks` - return tracks of specific user
+- `POST/api/tracks` - upload track
+- `PATCH /api/tracks/id` - edit track
+- `DELETE /api/tracks/id` - delete track
+
 ### likes
 - `POST /api/likes` - likes song
 - `DELETE /api/likes/id` - unlikes song
@@ -19,10 +27,3 @@
 - `POST /api/follows` - follow user
 - `DELETE /api/follows/id` - unfollow user
 
-### songs
-- `GET /api/tracks` - return all tracks
-- `GET /api/tracks/id` - return single track
-- `GET /users/userid/tracks` - return tracks of specific user
-- `POST/api/tracks` - upload track
-- `PATCH /api/tracks/id` - edit track
-- `DELETE /api/tracks/id` - delete track
