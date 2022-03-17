@@ -1,18 +1,44 @@
-## when not logged in
+## '/'
+  * Welcome Page
+  * Navbar
+    * Login/Signup Github etc link
+  * Track Play Bar
+    * trending music components
+  * require Login to route further
 
-# '/' - welcome page (log in, sign up, sample trending music/track play bar/navbar(github etc links))
+## '/discover'
+  * Login Home Page
+  * Navbar
+    * Logout/Upload/Userpage/Github etc Links
+  * Music
+    * Genre playlists
+    * track play bar
+  * Static Page along right of screen
+    * top artists
+    * liked tracks
+    * listening history
 
+## '/upload'
+  * Post a Track Page
+  * Navbar
+    * Logout/Upload/Userpage/Github etc Links
+  * Track Play Bar
 
-## when logged in
+## '/users/id'
+  * User Show Page
+  * Navbar
+    * Logout/Upload/Userpage/Github etc Links
+  * Track Play Bar
 
-# '/discover' - login home page (display playlists/songs. track playbar. navbar. static page along right rendering top artists, liked tracks, listening history
+## '/tracks/id'
+  * Song Show Page
+  * Comments Show Page
+    * CommentForm
+    * CommentIndex
+    * CommentItem  * Navbar
+    * Logout/Upload/Userpage/Github etc Links
+  * Track Play Bar
 
-# '/upload' - post a track page. track playbar. navbar
-
-# '/users/id' - user show page. track playbar. navbar
-
-# '/tracks/id' - song show page track playbar. navbar. comment form, comment index, comment item
 
 ## modals
-
-# Login/Signup
+  * Login
