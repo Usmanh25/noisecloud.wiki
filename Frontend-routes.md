@@ -1,21 +1,18 @@
-/ - front page (can log in and sign up)
+## when not logged in
 
-/discover - homepage (after logging in)
+# '/' - welcome page (log in, sign up, sample trending music/track play bar/navbar(github etc links))
 
-/upload - post a new track
 
-/tracks/:track_id - 
+## when logged in
 
-/users/:id - user profile
+# '/discover' - login home page (display playlists/songs. track playbar. navbar. static page along right rendering top artists, liked tracks, listening history
 
-/user/tracks
+# '/upload' - post a track page. track playbar. navbar
 
-/user/track/:id
+# '/users/id' - user show page. track playbar. navbar
 
-/user/:id/tracks
+# '/tracks/id' - song show page track playbar. navbar. comment form, comment index, comment item
 
-/user/playlists - shows the playlists the user has created
+## modals
 
-/user/:id/playlists - shows the playlists a specific user has created
-
-/user/playlists/:id
+# Login/Signup
