@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## Users
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## tracks
+## Tracks
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
@@ -28,7 +28,7 @@
 * index on `title`
 * index on `uploader_id`
 
-## comments
+## Comments
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
@@ -43,7 +43,7 @@
 * index on `commenter_id`
 * index on `track_id`
 
-## likes
+## Likes
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
