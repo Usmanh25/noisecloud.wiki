@@ -1,6 +1,3 @@
-Database Schema
-
- js
 # Database Schema
 
 ## users
