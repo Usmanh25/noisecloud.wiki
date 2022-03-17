@@ -5,7 +5,7 @@
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `email `          | string    | not null, unique      |
-| `name`            | string    | not null              |
+| `username`        | string    | not null              |
 | `password_digest` | string    | not null              |
 | `session_token`   | string    | not null, unique      |
 | `created_at`      | datetime  | not null              |
@@ -19,6 +19,7 @@
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `title`           | string    | not null, indexed     |
+| `genre`           | string    |                       |
 | `uploader_id`     | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
@@ -55,3 +56,18 @@
 * `track_id` references `tracks`
 * index on `user_id`
 * index on `track_id`
+
+## Follows
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `follower_id`     | integer   | not null, indexed, foreign key|
+| `user_id`         | integer    | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+
+* `follower_id` references `users`
+* `user_id` references `users`
+* index on `follower_id`
+* index on `user_id`
+
