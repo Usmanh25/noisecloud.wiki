@@ -41,3 +41,17 @@
 * `song_id` references `songs`
 * index on `commenter_id`
 * index on `song_id`
+
+## likes
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `liker_id`        | integer   | not null, indexed, foreign key|
+| `song_id`         | integer   | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+
+* `liker_id` references `users`
+* `song_id` references `songs`
+* index on `user_id`
+* index on `song_id`
