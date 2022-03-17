@@ -16,8 +16,9 @@
 - `DELETE /api/tracks/id` - delete track
 
 ### likes
-- `POST /api/likes` - likes song
-- `DELETE /api/likes/id` - unlikes song
+- `GET/api/user/likes` - shows users liked tracks
+- `POST /api/user/likes` - likes song
+- `DELETE /api/user/likes/id` - unlikes song
 
 ### comments
 - `POST /api/tracks/trackid/comments` - create comment
