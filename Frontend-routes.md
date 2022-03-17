@@ -1,4 +1,4 @@
-## '/'
+## `/`
   * Welcome Page
   * Navbar
     * Login/Signup Github etc link
@@ -6,7 +6,7 @@
     * trending music components
   * require Login to route further
 
-## '/discover'
+## `/discover`
   * Login Home Page
   * Navbar
     * Logout/Upload/Userpage/Github etc Links
@@ -18,19 +18,19 @@
     * liked tracks
     * listening history
 
-## '/upload'
+## `/upload`
   * Post a Track Page
   * Navbar
     * Logout/Upload/Userpage/Github etc Links
   * Track Play Bar
 
-## '/users/id'
+## `/users/id`
   * User Show Page
   * Navbar
     * Logout/Upload/Userpage/Github etc Links
   * Track Play Bar
 
-## '/tracks/id'
+## `/tracks/id`
   * Song Show Page
   * Comments Show Page
     * CommentForm
