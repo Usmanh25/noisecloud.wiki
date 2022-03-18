@@ -80,17 +80,17 @@
             41: {
                 id: 21,
                 follower_id: 2,
-                user_id: 11,
+                user_id: 1,
             },
             42: {
                 id: 22,
                 follower_id: 3,
-                user_id: 12,
+                user_id: 2,
             },
             43: {
                 id: 23,
                 follower_id: 1,
-                user_id: 13,
+                user_id: 3,
             },
         }
     }
@@ -109,7 +109,7 @@
     
     session: {
         currentUser: {
-          id: 7
+          id: 1
         }
     },
 
