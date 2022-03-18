@@ -1,43 +1,56 @@
-## `/`
-  * Welcome Page
-  * Navbar
-    * Login/Signup Github etc link
-  * Track Play Bar
-    * trending music components
-  * require Login to route further
 
-## `/discover`
-  * Login Home Page
-  * Navbar
-    * Logout/Upload/Userpage/Github etc Links
-  * Music
-    * Genre playlists
-    * track play bar
-  * Static Page along right of screen
-    * top artists
-    * liked tracks
-    * listening history
++ `/`
+  + `Splash`
+    + `MusicIndex`
+  + `NavBar`
+  + `TrackPlayBar`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
 
-## `/upload`
-  * Post a Track Page
-  * Navbar
-    * Logout/Upload/Userpage/Github etc Links
-  * Track Play Bar
++ `/discover`
+  + `NavBar`
+  + `MusicIndexMainComponent`
+  + `MusicIndexRightComponent`
 
-## `/users/id`
-  * User Show Page
-  * Navbar
-    * Logout/Upload/Userpage/Github etc Links
-  * Track Play Bar
++ `/upload`
+  + `UploadSongForm`
+  + `Navbar`
+  + `TrackPlayBar`
 
-## `/tracks/id`
-  * Song Show Page
-  * Comments Show Page
-    * CommentForm
-    * CommentIndex
-    * CommentItem  * Navbar
-    * Logout/Upload/Userpage/Github etc Links
-  * Track Play Bar
++ `/users/:userId`
+  + `Navbar`
+  + `TrackPlayBar`
+  + `ProfileComponent`
+    + `CommentComponent`
+    + `FollowersComponent`
+    + `LikesComponent`
+    + `TracksComponent`
+
++ `/users/:userId/comments`
+  + `CommentsComponent`
+  + `Navbar`
+  + `TrackPlayBar`
+
++ `/users/:userId/following`
+  + `FollowersComponent`
+  + `Navbar`
+  + `TrackPlayBar`
+
++ `/users/:userId/likes`
+  + `LikesComponent`
+  + `Navbar`
+  + `TrackPlayBar`
+
++ `/tracks/:trackId`
+  + `Navbar`
+  + `TrackPlayBar`
+  + `TrackCommentComponent`
+    + `TrackCommentIndex`
+    + `TrackCommentItem`
+
+
 
 
 ## modals
