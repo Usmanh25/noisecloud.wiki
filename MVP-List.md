@@ -24,8 +24,8 @@ Welcome to NoiseCloud wiki! NoiseCloud, a SoundCloud clone, is a music applicati
 
 - Users can comment on tracks
 
-### 6. Profile
+### 6. Playlists
 
-- Users have a public artist profile
+- Users can create a playlist
 
 ### 7. Production README
