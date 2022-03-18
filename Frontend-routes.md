@@ -10,7 +10,8 @@
   + `SessionForm`
 
 + `/discover`
-  + `NavBar`
+  + `Navbar`
+  + `TrackPlayBar`
   + `MusicIndexMainComponent`
   + `MusicIndexRightComponent`
 
@@ -29,19 +30,19 @@
     + `TracksComponent`
 
 + `/users/:userId/comments`
-  + `CommentsComponent`
   + `Navbar`
   + `TrackPlayBar`
+  + `CommentsComponent`
 
 + `/users/:userId/following`
-  + `FollowersComponent`
   + `Navbar`
   + `TrackPlayBar`
+  + `FollowersComponent`
 
 + `/users/:userId/likes`
-  + `LikesComponent`
   + `Navbar`
   + `TrackPlayBar`
+  + `LikesComponent`
 
 + `/tracks/:trackId`
   + `Navbar`
