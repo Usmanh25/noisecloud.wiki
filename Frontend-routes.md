@@ -15,7 +15,7 @@
   + `MusicIndexRightComponent`
 
 + `/upload`
-  + `UploadSongForm`
+  + `UploadTrackForm`
   + `Navbar`
   + `TrackPlayBar`
 
@@ -49,9 +49,6 @@
   + `TrackCommentComponent`
     + `TrackCommentIndex`
     + `TrackCommentItem`
-
-
-
 
 ## modals
   * Login/Logout/Signup 
