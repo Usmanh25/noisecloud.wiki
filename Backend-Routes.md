@@ -1,5 +1,5 @@
 ### users
-- `GET /api/user/:id` - user show page
+- `GET /api/users/:id` - return user info
 - `POST/api/users` - signup new user
 - `PATCH /api/users/:id` - edit user profile
 
@@ -8,11 +8,10 @@
 - `DELETE /api/session` - logout user
 
 ### tracks
-- `GET /api/tracks` - return all tracks
 - `GET /api/tracks/id` - return single track
 - `GET /users/userid/tracks` - return tracks of specific user
 - `POST/api/tracks` - upload track
-- `PATCH /api/tracks/id` - edit track
+- `PATCH /api/tracks/id` - update track
 - `DELETE /api/tracks/id` - delete track
 
 ### likes
