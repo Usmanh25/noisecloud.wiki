@@ -1,6 +1,6 @@
-Welcome to the NoiseCloud wiki!
+Welcome to NoiseCloud wiki!
 
-[Live Site](https://noisecloud.herokuapp.com/)
+[Live Site, Hosted on Heroku](https://noisecloud.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Database Schema](Database-Schema)
