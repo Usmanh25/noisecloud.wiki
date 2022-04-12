@@ -6,26 +6,28 @@ Welcome to NoiseCloud wiki! NoiseCloud, a SoundCloud clone, is a music applicati
 
 - Users can create an account to log in and out
 - Demo login available for testing
-- User's cannot access certain features unless logging in (liking & posting tracks)
+- Users cannot access features unless logged in 
 
-### 3. Playing/Posting Music 
+### 3. Playing/Posting Tracks
 
-- Users can play music
+- Logged in users can play music
 - Logged in users can post/delete music
 - Logged in users can view a list of their posted tracks
 - Logged in users can edit their existing tracks
 
-### 4. Liking Tracks
+### 4. Continuous Music Player
 
-- Logged in users can like tracks
-- Logged in users can view a list of their liked tracks
+- Logged in users can chose to have a single track looped continuously
+- Logged in users can view the length and duration of any track while listening
+- Logged in users can navigate through the site without music being interrupted
 
 ### 5. Comments
 
 - Users can comment on tracks
 
-### 6. Playlists
+### 6. User Page
 
-- Users can create a playlist
+- Logged in users will have a personal profile where they can view their uploaded tracks
+- Logged in users can navigate to other user pages to view their tracks
 
 ### 7. Production README
