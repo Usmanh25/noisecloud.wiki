@@ -8,22 +8,11 @@
 - `DELETE /api/session` - logout user
 
 ### tracks
-- `GET /api/tracks/id` - return single track
-- `GET /users/userid/tracks` - return tracks of specific user
+- `GET /api/tracks/:id` - return single track
 - `POST/api/tracks` - upload track
-- `PATCH /api/tracks/id` - update track
-- `DELETE /api/tracks/id` - delete track
-
-### likes
-- `GET/api/user/likes` - shows users liked tracks
-- `POST /api/user/likes` - likes song
-- `DELETE /api/user/likes/id` - unlikes song
+- `PATCH /api/tracks/:id` - update track
+- `DELETE /api/tracks/:id` - delete track
 
 ### comments
-- `POST /api/tracks/trackid/comments` - create comment
-- `DELETE /api/tracks/trackid/comments/id` - delete comment
-
-### follows
-- `POST /api/follows` - follow user
-- `DELETE /api/follows/id` - unfollow user
-
+- `POST /api/comments` - create comment
+- `DELETE /api/comments/:comment_id` - delete comment
