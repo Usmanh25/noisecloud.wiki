@@ -5,5 +5,5 @@ Welcome to NoiseCloud wiki!
 + [MVP list](mvp-list)
 + [Database Schema](Database-Schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
++ [Frontend routes](frontend-routes)
 + [Backend routes](backend-routes)
