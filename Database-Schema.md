@@ -18,6 +18,7 @@
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
+| `artist`          | string    | not null              |
 | `title`           | string    | not null, indexed     |
 | `genre`           | string    |                       |
 | `uploader_id`     | integer   | not null, indexed, foreign key|
@@ -42,32 +43,3 @@
 * `track_id` references `tracks`
 * index on `commenter_id`
 * index on `track_id`
-
-## Likes
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| `id`              | integer   | not null, primary key |
-| `liker_id`        | integer   | not null, indexed, foreign key|
-| `track_id`        | integer   | not null, indexed, foreign key|
-| `created_at`      | datetime  | not null              |
-| `updated_at`      | datetime  | not null              |
-
-* `liker_id` references `users`
-* `track_id` references `tracks`
-* index on `user_id`
-* index on `track_id`
-
-## Follows
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| `id`              | integer   | not null, primary key |
-| `follower_id`     | integer   | not null, indexed, foreign key|
-| `user_id`         | integer    | not null, indexed, foreign key|
-| `created_at`      | datetime  | not null              |
-| `updated_at`      | datetime  | not null              |
-
-* `follower_id` references `users`
-* `user_id` references `users`
-* index on `follower_id`
-* index on `user_id`
-
