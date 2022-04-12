@@ -1,19 +1,14 @@
 
 + `/`
-  + `Splash`
-    + `MusicIndex`
-  + `NavBar`
-  + `TrackPlayBar`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
+  + `Modal`
+    + `LoginFormContainer`
+    + `SignupFormContainer`
+  + `SplashContainer`
 
 + `/discover`
+  + `PlayButtonContainer`
   + `Navbar`
   + `TrackPlayBar`
-  + `MusicIndexMainComponent`
-  + `MusicIndexRightComponent`
 
 + `/upload`
   + `UploadTrackForm`
@@ -21,35 +16,13 @@
   + `TrackPlayBar`
 
 + `/users/:userId`
+  + `PlayButtonContainer`
   + `Navbar`
   + `TrackPlayBar`
-  + `ProfileComponent`
-    + `CommentComponent`
-    + `FollowersComponent`
-    + `LikesComponent`
-    + `TracksComponent`
-
-+ `/users/:userId/comments`
-  + `Navbar`
-  + `TrackPlayBar`
-  + `CommentsComponent`
-
-+ `/users/:userId/following`
-  + `Navbar`
-  + `TrackPlayBar`
-  + `FollowersComponent`
-
-+ `/users/:userId/likes`
-  + `Navbar`
-  + `TrackPlayBar`
-  + `LikesComponent`
 
 + `/tracks/:trackId`
+  + `CommentFormContainer`
+  + `CommentItemContainer`
+  + `PlayButtonContainer`
   + `Navbar`
   + `TrackPlayBar`
-  + `TrackCommentComponent`
-    + `TrackCommentIndex`
-    + `TrackCommentItem`
-
-## modals
-  * Login/Logout/Signup 
